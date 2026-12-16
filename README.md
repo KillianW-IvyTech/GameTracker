@@ -76,4 +76,4 @@ To run them in Android Studio, right-click the `test` folder and choose **Run 'T
 ## Creator
 
 **Killian Wallace**
-Software Development student at Ivy Tech Community College
+Ivy Tech Community College
