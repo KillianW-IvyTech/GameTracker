@@ -50,6 +50,7 @@ An Android app for keeping track of the video games you want to play, are playin
    ```bash
    git clone https://github.com/KillianW-IvyTech/GameTracker.git
    ```
+   (Or Download by zip and unzip it)
 2. **Open it in Android Studio:** go to **File → Open** and select the `GameTracker` folder.
 3. **Let Gradle sync:** Android Studio downloads everything it needs automatically. This can take a few minutes the first time.
 4. **Pick a device:** choose an emulator from **Device Manager**, or plug in a phone with USB debugging turned on.
